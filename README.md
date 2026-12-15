@@ -67,27 +67,8 @@ The screenshots show the following report-level KPI values for the displayed fil
 - **Data Modeling:** relationships between analytical tables.
 - **Interactive Reporting:** slicers, cross-filtering, and report-page navigation.
 
-## 📂 Repository Structure
 
-```text
-global-retail-sales-profitability-dashboard/
-├── README.md
-├── screenshots/
-│   ├── 01-executive-overview.png
-│   ├── 02-regional-performance.png
-│   ├── 03-discount-profitability.png
-│   ├── 04-product-category-intelligence.png
-│   └── 05-returns-operations.png
-├── dashboard/
-│   └── (add your .pbix file here)
-├── data/
-│   └── README.md
-└── documentation/
-    ├── business-problem.md
-    ├── data-model.md
-    ├── dax-measures.md
-    └── insights-and-recommendations.md
-```
+
 
 ## 🚀 How to Explore
 
