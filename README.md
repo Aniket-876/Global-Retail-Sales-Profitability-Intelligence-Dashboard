@@ -81,11 +81,6 @@ The screenshots show the following report-level KPI values for the displayed fil
 
 The raw dataset is not included in this screenshot package. Add the dataset source, licensing details, and refresh instructions in `data/README.md` before publishing. Do not upload restricted or personally identifiable data.
 
-## 👨‍💻 Author
-
-**Aniket Chaudhari**  
-B.Tech Computer Science · Data Analytics
-
 **Core skills:** Power BI · DAX · Power Query · SQL · Python · Excel · Data Visualization
 
 ---
