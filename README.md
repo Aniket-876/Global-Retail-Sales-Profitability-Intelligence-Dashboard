@@ -473,14 +473,9 @@ These are proposed improvements, not claims that the features are already implem
 
 ---
 
-## 👨‍💻 Author
-
-**Aniket Chaudhari**  
-B.Tech Computer Science | Data Analytics
-
 **Core Skills:** Power BI · DAX · Power Query · Data Modeling · SQL · Python · Excel · Data Visualization
 
-**GitHub:** [Aniket-876](https://github.com/Aniket-876)
+
 
 ---
 
